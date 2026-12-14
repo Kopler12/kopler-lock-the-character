@@ -11,6 +11,8 @@ ENTRY = """LOCK THE LOOK (swap [],keep order)
 6 FIX drift\u2192ref\u2191motion\u2193;outfit\u2192restate ID+neg;flicker\u2192cfg/denoise\u2193;lips\u2192shorten/re-time.Reject if pause-test fails:known in 1s,frozen"""
 
 
+# Catatan revisi: kalau pindah tool di tengah proyek, sheet dan ID tetap
+# dibawa apa adanya; yang boleh berubah cuma slot aksi dan tempatnya saja.
 def main() -> None:
     assert 1 <= len(ENTRY) <= 1000 and ENTRY.strip()
     os.makedirs("/output", exist_ok=True)
